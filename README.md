@@ -1,9 +1,5 @@
 # SPRFusion
 ## Leveraging Semantic Priors for Robust Multi-Exposure Image Registration and Fusion [IEEE TIP 2026]
-## :memo: TODO
-- :white_check_mark: Release training and testing code.
-- :white_check_mark: Release our training sets and test sets.
-- :white_check_mark: Release pretrained checkpoints.
 
 ## :monorail: Environment
 
@@ -80,6 +76,20 @@ python train.py --task_name train0 --train_stage 'joint' --num_epochs 1000
 python test.py --input_u 'path to ue image dir' --input_o 'path to oe image dir' --gt 'path to GT dir (if GT exists)' --need_H (if GT exists)
 # For dynamic scenes
 python test.py --input_u 'path to ue image dir' --input_o 'path to oe image dir' --gt 'path to GT dir (if GT exists)' --use_align --need_H (if GT exists)
+```
+
+## :pushpin: Citation
+
+If this work has been helpful to you, we would appreciate it if you could cite our paper! 
+
+```BibTex
+@article{liu2026leveraging,
+  title={Leveraging Semantic Priors for Robust Multi-Exposure Image Registration and Fusion},
+  author={Liu, Jinyuan and Huang, Qianjun and Wang, Di and Jiang, Zhiying and Liu, Risheng and Fan, Xin},
+  journal={IEEE Transactions on Image Processing},
+  year={2026},
+  publisher={IEEE}
+}
 ```
 
 ## :email: Contact
